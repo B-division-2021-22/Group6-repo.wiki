@@ -40,7 +40,9 @@
 ||USE OF STANDARD PARTS|DATUM|
 ||COST|DATUM|
 
+
 3.4:IMAGES OF DESIGNS
-![WhatsApp Image 2022-06-05 at 6 25 09 PM](https://user-images.githubusercontent.com/105428306/172051643-a6bffece-7b5a-421e-9c3d-d8d0611ec85a.jpeg)
-![WhatsApp Image 2022-06-05 at 6 25 10 PM](https://user-images.githubusercontent.com/105428306/172051633-4ad341df-50e1-4381-9e87-2000a0958d5a.jpeg)
-![WhatsApp Image 2022-06-05 at 6 25 10 PM (1)](https://user-images.githubusercontent.com/105428306/172051571-03f02a24-8ea1-4a37-b24f-d2e662235b6f.jpeg)
+![WhatsApp Image 2022-06-05 at 9 11 13 PM](https://user-images.githubusercontent.com/105428306/172058857-94b3e38f-597b-4852-873a-809c5da29cfa.jpeg)
+![WhatsApp Image 2022-06-05 at 9 11 14 PM (1)](https://user-images.githubusercontent.com/105428306/172058847-17a2d820-b93a-4d6c-bcaf-eee60ca062b4.jpeg)
+![WhatsApp Image 2022-06-05 at 9 11 14 PM](https://user-images.githubusercontent.com/105428306/172058819-c7f40b41-2dd1-49ce-baf0-2cb8ba79a59e.jpeg)
+
