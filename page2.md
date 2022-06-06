@@ -22,7 +22,6 @@
 
 
 ## 2.3 Functional clustering
-![image](https://user-images.githubusercontent.com/105428085/172102024-0f5d92b1-cdf4-4f4a-b8cd-ecca93616d44.png)
 
 ## 2.4 Sub Systems Identified
 ### 1.Movement
@@ -36,7 +35,7 @@
 |2|broom|circular|square|rectangle|
 |3|motor|dc motor|stepper motor|servo motor|
 |4|sensor|sound sensor|control sensor|IR sensor|ultra sonic sensor|
-|5|base ar wood|steel|acryllic sheet|
+|5|base | wood|steel|acryllic sheet|
 |6|energy provider|battery|plug in wall|solar power|
 |7|indication|LED|sound effect|
 
