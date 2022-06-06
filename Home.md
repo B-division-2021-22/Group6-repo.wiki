@@ -96,6 +96,9 @@ Design a  semi-automatic floor cleaning machine ,which is able to detect and cle
 
 ## 2.3 Functional clustering
 
+![image](https://user-images.githubusercontent.com/105428085/172219400-b78b0e75-eca7-4c01-ba6a-d8da90490fc4.png)
+
+
 ## 2.4 Sub Systems Identified
 ### 1.Movement
 ### 2.Cleaner
