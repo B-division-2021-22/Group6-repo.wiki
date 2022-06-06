@@ -1,6 +1,6 @@
 # 1.Problem Definition
 ##  Need statement:
-Design a floor cleaning machine which is easy to use for a sweeping purpose,with the system of dust detection .It should be user friendly.The colour of the machine is black and the size of the machine is 15-20cm.The cost of the machine should not exceed 3000 and it should work for 4-5 hours continuously,machine should indicate the user after the process is completed.
+design a semi
 ## 1.1 Question and Answers
 |Table 1: Questions and Answers|
 |------------------------------------------------------------------------------------|
