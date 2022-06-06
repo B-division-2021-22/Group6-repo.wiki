@@ -42,7 +42,6 @@
 
 
 3.4:IMAGES OF DESIGNS
-![WhatsApp Image 2022-06-05 at 9 11 13 PM](https://user-images.githubusercontent.com/105428306/172058857-94b3e38f-597b-4852-873a-809c5da29cfa.jpeg)
+![WhatsApp Image 2022-06-06 at 10 18 19 PM](https://user-images.githubusercontent.com/105428306/172207454-0c11eeae-7fce-4102-9e44-43cad592abf4.jpeg)
 ![WhatsApp Image 2022-06-05 at 9 11 14 PM (1)](https://user-images.githubusercontent.com/105428306/172058847-17a2d820-b93a-4d6c-bcaf-eee60ca062b4.jpeg)
-![WhatsApp Image 2022-06-05 at 9 11 14 PM](https://user-images.githubusercontent.com/105428306/172058819-c7f40b41-2dd1-49ce-baf0-2cb8ba79a59e.jpeg)
-
+![WhatsApp Image 2022-06-06 at 10 18 19 PM (1)](https://user-images.githubusercontent.com/105428306/172207512-c898c84a-eed3-4d30-9991-e0a584b9977a.jpeg)
