@@ -3,7 +3,7 @@
 |----------|-------|                                                                                                                                      
 |SAFETY|9|
 |EASE OF USE|8|
-|PORTABILTY|6|
+|PORTABILTY|7|
 |USE OF STANDARD PARTS|5|
 |COST|7|
 
@@ -11,34 +11,34 @@
 3.2:PUGH CHART 
 |DESIGN OBJECTIVES|WEIGHTS|DESIGN1|DESIGN2|DESIGN3|
 |-----------------|-------|-------|-------|-------|
-|SAFETY|9|+|++|DATUM|
-|EASE OF USE|8|+|+|DATUM|
-|PORTABILITY|6|--|-|DATUM|
-|USE OF STANDARD PARTS|5|-|--|DATUM|
-|COST|7|-|+|DATUM|
-|SCORE(+)||17|33||
-|SCORE(-)||-24|-16||
-|TOTAL||-7|17||
+|SAFETY|9|++|DATUM|++|
+|EASE OF USE|8|-|DATUM|-|
+|PORTABILITY|6|-|DATUM|-|
+|USE OF STANDARD PARTS|5|-|DATUM|+|
+|COST|7|+|DATUM|+|
+|SCORE(+)||25||30|
+|SCORE(-)||-19||-14|
+|TOTAL||6||16|
 
 
 3.3:JUSTIFICATION FOR THE SCORE GIVEN
 |DESIGN NO|OBJECTIVES|SCORE ALLOCATED|JUSTIFICATION FOR THE SCORE|
 |---------|----------|---------------|---------------------------|
-|1|SAFETY|+|
-||EASE OF USE|+|
-||PRTABILITY|--|
-||USE OF STANDARD PARTS|-|
-||COST|-|
-|2|SAFETY|++|
-||EASE OF USE|+|
+|1|SAFETY|++|
+||EASE OF USE|-|
 ||PRTABILITY|-|
-||USE OF STANDARD PARTS|--|
+||USE OF STANDARD PARTS|-|
 ||COST|+|
-|3|SAFETY|DATUM|
+|2|SAFETY|DATUM|
 ||EASE OF USE|DATUM|
 ||PRTABILITY|DATUM|
 ||USE OF STANDARD PARTS|DATUM|
 ||COST|DATUM|
+|3|SAFETY|++|
+||EASE OF USE|-|
+||PRTABILITY|-|
+||USE OF STANDARD PARTS|+|
+||COST|+|
 
 
 3.4:IMAGES OF DESIGNS
