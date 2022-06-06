@@ -29,7 +29,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |1.|materials to be used |Acryllic.|
 |2.|cost|under 3000.|
 |3.|power backup|The machine should work for at Least For 3-4 Hour|
-|4.|||
+|4.|Do you require any signals/sound, to know that machine has completed its work?|bluetooth|
 
 ## 1.3 IDENTIFYING CLIENT'S OBJECTIVES
 
