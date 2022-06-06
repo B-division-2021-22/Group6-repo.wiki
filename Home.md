@@ -1,6 +1,8 @@
 # 1.Problem Definition
 ##  Need statement:
-design a semi
+Home automation industry,is in need of automated cleaning and sweeping machine which requires no human intervention and can sense the dirt accumulation (clean only when required).
+
+
 ## 1.1 Question and Answers
 |Table 1: Questions and Answers|
 |------------------------------------------------------------------------------------|
