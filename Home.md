@@ -110,10 +110,9 @@ Design a  semi-automatic floor cleaning machine ,which is able to detect and cle
 |1|movement|wheels|conveyor|
 |2|broom|circular|square|rectangle|
 |3|motor|dc motor|stepper motor|servo motor|
-|4|sensor|sound sensor|control sensor|IR sensor|ultra sonic sensor|
-|5|base | wood|steel|acryllic sheet|
-|6|energy provider|battery|plug in wall|solar power|
-|7|indication|LED|buzzer|
+|4|base | wood|steel|acryllic sheet|
+|5|energy provider|battery|plug in wall|solar power|
+|6|indication|LED|buzzer|
 
 
 
