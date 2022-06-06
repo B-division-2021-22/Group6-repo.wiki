@@ -53,7 +53,7 @@ and user friendly.
 
  ## Problem definition version 1.2
 
-Design a floor cleaning machine which is semi-controlled 
+Design a semi-automatic pin ball launching device,which is able to do accurate launching process,it should be portable and user friendly.Device must not exceed 30.6 inches,should be able to launch atleast 2 balls per minute,budget to build should not exceed 1500 and it should work 1 hour.
 
 
 
