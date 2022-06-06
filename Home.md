@@ -1,6 +1,6 @@
 # 1.Problem Definition
 ##  Need statement:
-Home automation industry,is in need of automated cleaning and sweeping machine which requires no human intervention and can sense the dirt accumulation (clean only when required).
+Home automation industry,is in need of automated cleaning machine which requires no human intervention and can sense the dirt accumulation (clean only when required).
 
 
 ## 1.1 Question and Answers
