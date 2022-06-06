@@ -10,14 +10,14 @@ Home automation industry,is in need of automated cleaning machine which requires
 |*Sl.no|Questions|Answers|Objective/Function/Constraints*|
 |-----|---------|-------|----------------------------|
 |1.|which type of machine do you want?|floor cleaning machine.|objective|
-|2.|should the machine be automatic or manual?|the machine should be semiautomatic.|Function|
+|2.|should the machine be automatic or manual?|the machineshould be semiautomatic|objective|
 |3.|machine should be fixed or portable?|the machine should be portable|objective|
 |4.|will the machine be user-friendly?|yes|objective|
-|5.|what is the cost of the machine|between 2000-3000|constraint|
-|6.|how many minutes machine should work?|4 hours|constraint|
-|7.|what is the size of the machine?|15-20 cm|constraint|
+|5.|what is the cost of the machine?|between 2000-3000|constraint|
+|6.|how many hours machine should work?|3-4 hours|constraint|
+|7.|what is the size of the machine?|50-70 cm|constraint|
 |8.|what kind of material can be used?|acrylic  |objective|
-|9.|is machine should detect the any obstacles?|yes| function|
+|9.|is machine should detect the any obsticles?|yes| function|
 |10.|what other features are expected?|it should give indication to user after the completion of work|function|
 
 ## 1.2 BASIC SURVEY AND REQUIREMENTS
@@ -28,7 +28,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |------|------------------------------|----------------------|
 |1.|materials to be used |Acryllic.|
 |2.|cost|under 3000.|
-|3.|power backup|The machine should work for at Least For 5-6 Hour|
+|3.|power backup|The machine should work for at Least For 3-4 Hour|
 |4.|||
 
 ## 1.3 IDENTIFYING CLIENT'S OBJECTIVES
@@ -49,13 +49,13 @@ and user friendly.
 |-----|-----------|
 |1|The weight of the machine is not more than 1.5 kg|
 |2|Cost between 2000-3000RS|
-|3|Size is 15 cm|
-|4|Power backup 4-5 hrs|
+|3|Size is 70cm|
+|4|Power backup 3-4 hrs|
 |5|Black coloured|
 
  ## Problem definition version 1.2
 
-Design a semi-automatic floor cleaning machine, which clean the area.The machine is portable. Machine must not exceed the size of 15 cm and the machine should be able to clean area for at least 2hrs at last budget  should not exceed the cost of 3000.
+Design a semi-automatic floor cleaning machine, which clean the area.The machine is portable. Machine must not exceed the size of 70 cm and the machine should be able to clean area for at least 3hrs,the budget should not exceed the cost of 3000.
 
 
 
@@ -64,13 +64,12 @@ Design a semi-automatic floor cleaning machine, which clean the area.The machine
 
 |Sl.no|Functions| 
 |-----|---------|
-|1|the machine should be semiautomatic|
-|2|Dtect obstacles|
-|3|It give indicator after completition of process |
-|4|Collection the dust and store it. |
+|1|Detect obstacles|
+|2|It give indicator after completition of process |
+|3|Collection the dust and store it. |
 
 ## Problem Definition Version 1.3:-
-Design a  semi-automatic floor cleaning machine ,which is able to detect and clean the dust,it should be light weight and user friendly. It must not exceed the cost 3000Rs ,it should be able to move in a path and clean the area and it should work 4 to 5 hours.The device will give indication after completion of work.
+Design a  semi-automatic floor cleaning machine ,which is able to detect and clean the dust,it should be light weight and user friendly. It must not exceed the cost 3000Rs ,it should be able to move in a path and clean the area and it should work3 to 4 hours.The device will give indication after completion of work.
 
 ## 2.Conceptual Design and Product Architecture
 
@@ -80,7 +79,7 @@ Design a  semi-automatic floor cleaning machine ,which is able to detect and cle
 |SI.no|Functions|
 |-----|---------|
 |1|Machine movement|
-|2|sweeping of machine|
+|2|sweeping of the floor|
 |3|dust storage|
 |4|release of dust|
 |5|stop the machine|
