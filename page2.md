@@ -22,6 +22,8 @@
 
 
 ## 2.3 Functional clustering
+![IMG_20220606_111108](https://user-images.githubusercontent.com/105428085/172206087-f89edb6a-8914-4a8e-a685-6b6fe4356ae0.JPG)
+
 
 ## 2.4 Sub Systems Identified
 ### 1.Movement
@@ -31,13 +33,12 @@
 ## 2.5 Establishing Means-Morphological Chart
 | |subfunctions|Means-1|Means-2|Means-3|
 |-|------------|-------|-------|-------|
-|1|movement|wheels|conveyor|
-|2|broom|circular|square|rectangle|
+|1|movement|wheels![image](https://user-images.githubusercontent.com/105428085/172207010-07913894-c639-4806-910c-f7b743646089.png)|conveyor|
+|2|broom|circular|square|cylindrical|
 |3|motor|dc motor|stepper motor|servo motor|
-|4|sensor|sound sensor|control sensor|IR sensor|ultra sonic sensor|
-|5|base | wood|steel|acryllic sheet|
-|6|energy provider|battery|plug in wall|solar power|
-|7|indication|LED|sound effect|
+|4|base | wood|steel|acryllic sheet|
+|5|energy provider|battery|plug in wall|solar power|
+|6|indication|LED|sound effect|
 
 
 
