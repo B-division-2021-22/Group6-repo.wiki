@@ -22,6 +22,8 @@
 
 
 ## 2.3 Functional clustering
+![image](https://user-images.githubusercontent.com/105428085/172102024-0f5d92b1-cdf4-4f4a-b8cd-ecca93616d44.png)
+
 ## 2.4 Sub Systems Identified
 ### 1.Movement
 ### 2.Cleaner
