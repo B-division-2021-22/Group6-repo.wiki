@@ -105,15 +105,15 @@ Design a  semi-automatic floor cleaning machine ,which is able to detect and cle
 ### 3.Storing unit
 ### 4.Indicatior
 ## 2.5 Establishing Means-Morphological Chart
-| |subfunctions|Means-1|Means-2|Means-3|
-|-|------------|-------|-------|-------|
+| |subfunctions|Means-1|Means-2|
+|-|------------|-------|-------|
 |1|movement|wheels|conveyor|
 |2|broom|circular|square|rectangle|
 |3|motor|dc motor|stepper motor|servo motor|
 |4|sensor|sound sensor|control sensor|IR sensor|ultra sonic sensor|
 |5|base | wood|steel|acryllic sheet|
 |6|energy provider|battery|plug in wall|solar power|
-|7|indication|LED|sound effect|
+|7|indication|LED|buzzer|
 
 
 
