@@ -26,9 +26,10 @@ Home automation industry,is in need of automated cleaning machine which requires
 
 |*Sl.no|Oservation from Surveys|Requirements*|
 |------|------------------------------|----------------------|
-|1.|base sheet of the machine |Acryllic|
-|2.|power backup|The machine should work for at Least For 3-4 Hour|
-|3.|Do you require any signals/sound, to know that machine has completed its work?|bluetooth|
+|1.|Base sheet of the machine |Acryllic|
+|2.|Power backup|The machine should work for at Least For 3-4 Hour|
+|3.|Do you require any signals/sound, to know that machine has completed its work?|Bluetooth|
+|4.|Cost|Under 3000Rs|
 
 ## 1.3 IDENTIFYING CLIENT'S OBJECTIVES
 
