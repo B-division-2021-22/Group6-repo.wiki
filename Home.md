@@ -50,12 +50,12 @@ and user friendly.
 |1|The weight of the machine is not more than 1.5 kg|
 |2|Cost between 3000RS|
 |3|Size is 70cm|
-|4|Power backup 4 hrs|
+|4|Power backup 4hrs|
 |5|Black coloured|
 
  ## Problem definition version 1.4.1
 
-Design a semi-automatic floor cleaning machine, which clean the area.The machine is portable. Machine must not exceed the size of 70 cm and the machine should be able to clean area for at least 4hrs,the budget is 3000Rs.
+Design a semi-automatic floor cleaning machine, which clean the area.The machine is portable. Machine must not exceed the size of 70 cm and the machine should be able to clean area at least 4hrs,the budget is 3000Rs.
 
 
 
