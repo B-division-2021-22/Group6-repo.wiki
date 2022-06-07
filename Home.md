@@ -17,8 +17,9 @@ Home automation industry,is in need of automated cleaning machine which requires
 |6.|How many hours machine should work?|4 hours|Constraint|
 |7.|What is the size of the machine?|70 cm|Constraint|
 |8.|What kind of material can be used?|Acryllic  |Objective|
-|9.|Is machine should detect the any obstacles?|yes| Function|
-|10.|What other features are expected?|It should give indication to user after the completion of work|Function|
+|9.|How much area machine will cover in first charge ?|1300sq feet| Objective|
+|10.|Is machine should detect the any obstacles?|yes| Function|
+|11.|What other features are expected?|It should give indication to user after the completion of work|Function|
 
 ## 1.2 BASIC SURVEY AND REQUIREMENTS
 |Table 2: Obesrvation from a literature survey|
@@ -38,7 +39,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |1|Machine should be semi-controlled|
 |2|Machine should be light weight|
 |3|Machine should be user-friendly|
-
+|4|Machine should cover the area of 1300sq feet in first charge|
 ## Problem Definition Version 1.3.1:-
 Design a floor cleaning machine which is semi-controlled which covers 1300 sq feet area in first charge.It should be light weight
 and user friendly.
