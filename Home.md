@@ -59,7 +59,7 @@ Design a semi-automatic floor cleaning machine, which clean the area.The machine
 
 
 
-##1.5 Establish Functions
+## 1.5 Establish Functions
 
 |Sl.no|Functions| 
 |-----|---------|
