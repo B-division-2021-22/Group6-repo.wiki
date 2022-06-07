@@ -17,7 +17,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |6.|How many hours machine should work?|4 hours|Constraint|
 |7.|What is the size of the machine?|70 cm|Constraint|
 |8.|What kind of material can be used?|Acryllic  |Objective|
-|9.|How much area machine will cover in first charge ?|1300sq feet| Constraint|
+|9.|How much area machine will cover in first charge ?|300sq feet| Constraint|
 |10.|Is machine should detect the any obstacles?|yes| Function|
 |11.|What other features are expected?|It should give indication to user after the completion of work|Function|
 
@@ -41,7 +41,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |3|Machine should be user-friendly|
 
 ## Problem Definition Version 1.3.1:-
-Design a floor cleaning machine which is semi-controlled which covers 1300 sq feet area in first charge.It should be light weight
+Design a floor cleaning machine which is semi-controlled which covers 300 sq feet area in first charge.It should be light weight
 and user friendly.
 
 ## 1.4 Identify Constraints
@@ -57,7 +57,7 @@ and user friendly.
 
  ## Problem definition version 1.4.1
 
-Design a semi-automatic floor cleaning machine, which clean the area.The machine is portable. Machine must not exceed the size of 70 cm and the machine should be able to clean area of 1300sq feet and give power backup upto 4hrs,under the budget of 3000Rs.
+Design a semi-automatic floor cleaning machine, which clean the area.The machine is portable. Machine must not exceed the size of 70 cm and the machine should be able to clean area of 300sq feet and give power backup upto 4hrs,under the budget of 3000Rs.
 
 
 
@@ -71,7 +71,7 @@ Design a semi-automatic floor cleaning machine, which clean the area.The machine
 |3|Collection the dust and store it. |
 
 ## Problem Definition Version 1.5.1:-
-Design a  semi-automatic floor cleaning machine ,which is able to detect and clean the dust,it should be light weight and user friendly. It must not exceed the cost 3000Rs ,it should be able to move in a path and clean the area and it should work to 4 hours.The device will give indication after completion of work.
+Design a  semi-automatic floor cleaning machine ,which is able to detect and clean the dust,it should be light weight and user friendly. It must not exceed the cost 3000Rs ,it should be able to move in a path and clean the area of 300sq feet and it should work upto 4 hours.The device will give indication after completion of work.
 
 ## 2.Conceptual Design and Product Architecture
 
