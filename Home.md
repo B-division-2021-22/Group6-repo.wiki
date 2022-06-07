@@ -39,7 +39,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |1|Machine should be semi-controlled|
 |2|Machine should be light weight|
 |3|Machine should be user-friendly|
-|4|Machine should cover the area of 1300sq feet in first charge|
+
 ## Problem Definition Version 1.3.1:-
 Design a floor cleaning machine which is semi-controlled which covers 1300 sq feet area in first charge.It should be light weight
 and user friendly.
@@ -53,10 +53,11 @@ and user friendly.
 |3|Size is 70cm|
 |4|Power backup 4hrs|
 |5|Black coloured|
+|6|Machine should cover the area of 1300sq feet in first charge
 
  ## Problem definition version 1.4.1
 
-Design a semi-automatic floor cleaning machine, which clean the area.The machine is portable. Machine must not exceed the size of 70 cm and the machine should be able to clean area at least 4hrs,the budget is 3000Rs.
+Design a semi-automatic floor cleaning machine, which clean the area.The machine is portable. Machine must not exceed the size of 70 cm and the machine should be able to clean area of 1300sq feet and give power backup upto 4hrs,under the budget of 3000Rs.
 
 
 
