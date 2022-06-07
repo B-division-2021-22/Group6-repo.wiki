@@ -14,7 +14,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |3.|Machine should be fixed or portable?|The machine should be portable|Objective|
 |4.|Will the machine be user-friendly?|Yes|Objective|
 |5.|What is the cost of the machine?|Between 2000-3000Rs|Constraint|
-|6.|How many hours machine should work?|3-4 hours|Constraint|
+|6.|How many hours machine should work?|4 hours|Constraint|
 |7.|What is the size of the machine?|70 cm|Constraint|
 |8.|What kind of material can be used?|Acryllic  |Objective|
 |9.|Is machine should detect the any obstacles?|yes| Function|
@@ -27,7 +27,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |*Sl.no|Oservation from Surveys|Requirements*|
 |------|------------------------------|----------------------|
 |1.|Base sheet of the machine |Acryllic|
-|2.|Power backup|The machine should work for at Least For 3-4 Hour|
+|2.|Power backup|The machine should work for at Least For 4 Hour|
 |3.|Do you require any signals/sound, to know that machine has completed its work?|Bluetooth|
 |4.|Cost|Under 3000Rs|
 
@@ -48,14 +48,14 @@ and user friendly.
 |Sl.no|Constraints|
 |-----|-----------|
 |1|The weight of the machine is not more than 1.5 kg|
-|2|Cost between 2000-3000RS|
+|2|Cost between 3000RS|
 |3|Size is 70cm|
-|4|Power backup 3-4 hrs|
+|4|Power backup 4 hrs|
 |5|Black coloured|
 
  ## Problem definition version 1.4.1
 
-Design a semi-automatic floor cleaning machine, which clean the area.The machine is portable. Machine must not exceed the size of 70 cm and the machine should be able to clean area for at least 3hrs,the budget should not exceed the cost of 3000.
+Design a semi-automatic floor cleaning machine, which clean the area.The machine is portable. Machine must not exceed the size of 70 cm and the machine should be able to clean area for at least 4hrs,the budget is 3000Rs.
 
 
 
