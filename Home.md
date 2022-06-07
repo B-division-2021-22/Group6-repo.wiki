@@ -9,16 +9,16 @@ Home automation industry,is in need of automated cleaning machine which requires
 
 |*Sl.no|Questions|Answers|Objective/Function/Constraints*|
 |-----|---------|-------|----------------------------|
-|1.|which type of machine do you want?|floor cleaning machine.|objective|
-|2.|should the machine be automatic or manual?|the machineshould be semiautomatic|objective|
-|3.|machine should be fixed or portable?|the machine should be portable|objective|
-|4.|will the machine be user-friendly?|yes|objective|
-|5.|what is the cost of the machine?|between 2000-3000|constraint|
-|6.|how many hours machine should work?|3-4 hours|constraint|
-|7.|what is the size of the machine?|50-70 cm|constraint|
-|8.|what kind of material can be used?|acrylic  |objective|
-|9.|is machine should detect the any obsticles?|yes| function|
-|10.|what other features are expected?|it should give indication to user after the completion of work|function|
+|1.|Which type of machine do you want?|floor cleaning machine.|objective|
+|2.|Should the machine be automatic or manual?|the machineshould be semiautomatic|objective|
+|3.|Machine should be fixed or portable?|the machine should be portable|objective|
+|4.|Will the machine be user-friendly?|yes|objective|
+|5.|What is the cost of the machine?|between 2000-3000|constraint|
+|6.|How many hours machine should work?|3-4 hours|constraint|
+|7.|What is the size of the machine?|50-70 cm|constraint|
+|8.|What kind of material can be used?|acrylic  |objective|
+|9.|Is machine should detect the any obstacles?|yes| function|
+|10.|What other features are expected?|it should give indication to user after the completion of work|function|
 
 ## 1.2 BASIC SURVEY AND REQUIREMENTS
 |Table 2: Obesrvation from a literature survey|
@@ -27,9 +27,8 @@ Home automation industry,is in need of automated cleaning machine which requires
 |*Sl.no|Oservation from Surveys|Requirements*|
 |------|------------------------------|----------------------|
 |1.|base sheet of the machine |Acryllic|
-|2.|cost|under 3000.|
-|3.|power backup|The machine should work for at Least For 3-4 Hour|
-|4.|Do you require any signals/sound, to know that machine has completed its work?|bluetooth|
+|2.|power backup|The machine should work for at Least For 3-4 Hour|
+|3.|Do you require any signals/sound, to know that machine has completed its work?|bluetooth|
 
 ## 1.3 IDENTIFYING CLIENT'S OBJECTIVES
 
