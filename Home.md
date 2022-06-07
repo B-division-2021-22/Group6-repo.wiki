@@ -13,7 +13,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |2.|Should the machine be automatic or manual?|the machineshould be semiautomatic|objective|
 |3.|Machine should be fixed or portable?|the machine should be portable|objective|
 |4.|Will the machine be user-friendly?|yes|objective|
-|5.|What is the cost of the machine?|between 2000-3000|constraint|
+|5.|What is the cost of the machine?|between 2000-3000Rs|constraint|
 |6.|How many hours machine should work?|3-4 hours|constraint|
 |7.|What is the size of the machine?|50-70 cm|constraint|
 |8.|What kind of material can be used?|acrylic  |objective|
@@ -34,11 +34,11 @@ Home automation industry,is in need of automated cleaning machine which requires
 
 |Sl.no|Objectives|
 |-----|----------|
-|1|Machine should be semicontrolled|
+|1|Machine should be semi-controlled|
 |2|Machine should be light weight|
 |3|Machine should be user-friendly|
 
-## Problem Definition Version 1.1:-
+## Problem Definition Version 1.3.1:-
 Design a floor cleaning machine which is semi-controlled which covers 1300 sq feet area in first charge.It should be light weight
 and user friendly.
 
@@ -52,7 +52,7 @@ and user friendly.
 |4|Power backup 3-4 hrs|
 |5|Black coloured|
 
- ## Problem definition version 1.2
+ ## Problem definition version 1.4.1
 
 Design a semi-automatic floor cleaning machine, which clean the area.The machine is portable. Machine must not exceed the size of 70 cm and the machine should be able to clean area for at least 3hrs,the budget should not exceed the cost of 3000.
 
@@ -67,7 +67,7 @@ Design a semi-automatic floor cleaning machine, which clean the area.The machine
 |2|It give indicator after completition of process |
 |3|Collection the dust and store it. |
 
-## Problem Definition Version 1.3:-
+## Problem Definition Version 1.5.1:-
 Design a  semi-automatic floor cleaning machine ,which is able to detect and clean the dust,it should be light weight and user friendly. It must not exceed the cost 3000Rs ,it should be able to move in a path and clean the area and it should work3 to 4 hours.The device will give indication after completion of work.
 
 ## 2.Conceptual Design and Product Architecture
@@ -113,6 +113,16 @@ Design a  semi-automatic floor cleaning machine ,which is able to detect and cle
 |4|BASE SHEET|WOODSHEET![image](https://user-images.githubusercontent.com/105428085/172211090-caaf6135-190b-45d9-83f4-6cc7de31e474.png)|STEEL SHEET![image](https://user-images.githubusercontent.com/105428085/172210789-7b99e0bf-9e03-4a6b-98de-c3ca3b7c6b9e.png)|
 |5|ENERGY PROVIDER|BATTERY![image](https://user-images.githubusercontent.com/105428085/172211392-dd5c0465-ea78-4cbf-9130-d0413ad26f65.png)|PLUG IN WALL![image](https://user-images.githubusercontent.com/105428085/172211568-602a3735-f9c2-41ee-9086-ad9891d151ef.png)|
 |6|INDICATION|LED![image](https://user-images.githubusercontent.com/105428085/172212091-52de0950-16ed-4ef9-aa23-db30d67526eb.png)|BUZEER![image](https://user-images.githubusercontent.com/105428085/172212465-09ee4ca9-a346-4795-b768-73650be55821.png)|
+## 2.6 Concept Generation
+## 2.6.1
+![WhatsApp Image 2022-06-06 at 10 18 19 PM](https://user-images.githubusercontent.com/105428306/172207454-0c11eeae-7fce-4102-9e44-43cad592abf4.jpeg)
+## 2.6.2
+![WhatsApp Image 2022-06-05 at 9 11 14 PM (1)](https://user-images.githubusercontent.com/105428306/172058847-17a2d820-b93a-4d6c-bcaf-eee60ca062b4.jpeg)
+##2.6.3
+![WhatsApp Image 2022-06-06 at 10 18 19 PM (1)](https://user-images.githubusercontent.com/105428306/172207512-c898c84a-eed3-4d30-9991-e0a584b9977a.jpeg)
+
+
+
 
 ## 3.1:ASIGNS WEIGHTS TO THE OBJECTIVES                                                                                                                                                    
 |OBJECTIVES|WEIGHTS|                                                                                                                                                                                                                                                       
@@ -156,13 +166,9 @@ Design a  semi-automatic floor cleaning machine ,which is able to detect and cle
 ||USE OF STANDARD PARTS|0|STANDARD PARTS ARE USED
 ||COST|0|COSTS MORE|
 
+## Final Design
 
-## 3.4:IMAGES OF DESIGNS
-![WhatsApp Image 2022-06-06 at 10 18 19 PM](https://user-images.githubusercontent.com/105428306/172207454-0c11eeae-7fce-4102-9e44-43cad592abf4.jpeg)
 ![WhatsApp Image 2022-06-05 at 9 11 14 PM (1)](https://user-images.githubusercontent.com/105428306/172058847-17a2d820-b93a-4d6c-bcaf-eee60ca062b4.jpeg)
-![WhatsApp Image 2022-06-06 at 10 18 19 PM (1)](https://user-images.githubusercontent.com/105428306/172207512-c898c84a-eed3-4d30-9991-e0a584b9977a.jpeg)
-
-
 
 
 
