@@ -69,7 +69,7 @@ Design a semi-automatic floor cleaning machine, which clean the area.The machine
 |3|Collection the dust and store it. |
 
 ## Problem Definition Version 1.5.1:-
-Design a  semi-automatic floor cleaning machine ,which is able to detect and clean the dust,it should be light weight and user friendly. It must not exceed the cost 3000Rs ,it should be able to move in a path and clean the area and it should work3 to 4 hours.The device will give indication after completion of work.
+Design a  semi-automatic floor cleaning machine ,which is able to detect and clean the dust,it should be light weight and user friendly. It must not exceed the cost 3000Rs ,it should be able to move in a path and clean the area and it should work to 4 hours.The device will give indication after completion of work.
 
 ## 2.Conceptual Design and Product Architecture
 
