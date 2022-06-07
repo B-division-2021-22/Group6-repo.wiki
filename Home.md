@@ -15,7 +15,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |4.|Will the machine be user-friendly?|Yes|Objective|
 |5.|What is the cost of the machine?|Between 2000-3000Rs|Constraint|
 |6.|How many hours machine should work?|3-4 hours|Constraint|
-|7.|What is the size of the machine?|50-70 cm|Constraint|
+|7.|What is the size of the machine?|70 cm|Constraint|
 |8.|What kind of material can be used?|Acryllic  |Objective|
 |9.|Is machine should detect the any obstacles?|yes| Function|
 |10.|What other features are expected?|It should give indication to user after the completion of work|Function|
