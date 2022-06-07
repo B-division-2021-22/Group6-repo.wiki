@@ -49,7 +49,7 @@ and user friendly.
 |Sl.no|Constraints|
 |-----|-----------|
 |1|The weight of the machine is not more than 1.5 kg|
-|2|Cost between 3000RS|
+|2|Cost under 3000RS|
 |3|Size is 70cm|
 |4|Power backup 4hrs|
 |5|Black coloured|
