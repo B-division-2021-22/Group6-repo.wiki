@@ -14,7 +14,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |3.|Should the machine be user-friendly?|Yes|Objective|
 |4.|What kind of material can be used?|Acryllic  |Objective|
 |5.|What is the cost of the machine?|within 3000Rs|Constraint|
-|6.|How many hours machine should work?|4 hours|Constraint|
+|6.|How many hours machine should work?|1 hours|Constraint|
 |7.|What is the size of the machine?|1.5 ft*1.5 ft|Constraint|
 |8.|How much area machine should cover in its first charge?|30sq feet| Constraint|
 |9.|Is machine should detect the any obstacles?|Yes| Function|
@@ -27,7 +27,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |*Sl.no|Oservation from Surveys|Requirements*|
 |------|------------------------------|----------------------|
 |1.|Base sheet of the machine |Acryllic|
-|2.|Power backup|The machine should work for at least for 4 hour|
+|2.|Power backup|The machine should work for at least for 1 hour|
 |3.|Do you require any signals/sound, to know that machine has completed its work?|Bluetooth|
 |4.|Cost|within 3000Rs|
 
@@ -50,13 +50,13 @@ Design a semi-automatic floor cleaning machine which is able to do cleaning proc
 |1|The machine should be less weighted|
 |2|Cost of the machine should be within 3000rs|
 |3|Size of the machine is 70cm|
-|4|The machine should work for 4hrs|
+|4|The machine should work for 1 hrs|
 |5|Colour of the machine is black colour|
 |6|Machine should covers the area of 30sq feet in its first charge|
 
  ## Problem definition version 1.4.1
 
-Design a semi-automatic floor cleaning machine,which is able to do accurate and hygienic floor cleaning process,it should be portable and user friendly. Machine must not exceed the size of 1.5 ft*1.5 ft and the machine should be able to clean area of 30sq feet and give power backup upto 4hrs,within the budget of 3000Rs.
+Design a semi-automatic floor cleaning machine,which is able to do accurate and hygienic floor cleaning process,it should be portable and user friendly. Machine must not exceed the size of 1.5 ft*1.5 ft and the machine should be able to clean area of 30sq feet and give power backup upto 1hrs,within the budget of 3000Rs.
 
 
 
@@ -70,7 +70,7 @@ Design a semi-automatic floor cleaning machine,which is able to do accurate and 
 |3|Machine should collects the dust and store it|
 
 ## Problem Definition Version 1.5.1:-
-Design a semi-automatic floor cleaning machine,which is able to do accurate and hygienic floor cleaning process, which is able to detect and clean the dust,it should be light weight and user friendly. It should not exceed the cost 3000Rs,it should be able to move in a path and clean the area of 30sq feet and it should work upto 4hours.The device will give indication after completion of work.
+Design a semi-automatic floor cleaning machine,which is able to do accurate and hygienic floor cleaning process, which is able to detect and clean the dust,it should be light weight and user friendly. It should not exceed the cost 3000Rs,it should be able to move in a path and clean the area of 30sq feet and it should work upto 1 hrs.The device will give indication after completion of work.
 
 ## 2.Conceptual Design and Product Architecture
 
