@@ -41,7 +41,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |4|Machine should be user-friendly|
 
 ## Problem Definition Version 1.3.1:-
-Design a semi-automatic floor cleaning machine which is able to do accurate and hygienic floor cleaning process,It should be light weight and user friendly.
+Design a semi-automatic floor cleaning machine which is able to do cleaning process,It should be light weight and user friendly.
 
 ## 1.4 Identify Constraints
 
