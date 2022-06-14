@@ -83,8 +83,7 @@ Design a semi-automatic floor cleaning machine,which is able to do accurate and 
 |2|sweeping of the floor|
 |3|dust storage|
 |4|release of dust|
-|5|stop the machine|
-|6|indication of process completion|
+|5|indication of process completion|
 
 
 
