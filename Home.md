@@ -9,17 +9,16 @@ Home automation industry,is in need of automated cleaning machine which requires
 
 |*Sl.no|Questions|Answers|Objective/Function/Constraint*|
 |-----|---------|-------|----------------------------|
-|1.|Which type of machine do you want?|floor cleaning machine.|Objective|
-|2.|Should the machine be automatic or manual?|The machine should be semiautomatic|Objective|
-|3.|Machine should be fixed or portable?|The machine should be portable|Objective|
-|4.|Should the machine be user-friendly?|Yes|Objective|
-|5.|What kind of material can be used?|Acryllic  |Objective|
-|6.|What is the cost of the machine?|within 3000Rs|Constraint|
-|7.|How many hours machine should work?|4 hours|Constraint|
-|8.|What is the size of the machine?|70 cm|Constraint|
-|9.|How much area machine should cover in its first charge?|30sq feet| Constraint|
-|10.|Is machine should detect the any obstacles?|yes| Function|
-|11.|What other features are expected?|It should give indication to user after the completion of work|Function|
+|1.|Should the machine be automatic or manual?|The machine should be semiautomatic|Objective|
+|2.|Machine should be fixed or portable?|The machine should be portable|Objective|
+|3.|Should the machine be user-friendly?|Yes|Objective|
+|4.|What kind of material can be used?|Acryllic  |Objective|
+|5.|What is the cost of the machine?|within 3000Rs|Constraint|
+|6.|How many hours machine should work?|4 hours|Constraint|
+|7.|What is the size of the machine?|70 cm|Constraint|
+|8.|How much area machine should cover in its first charge?|30sq feet| Constraint|
+|9.|Is machine should detect the any obstacles?|yes| Function|
+|10.|What other features are expected?|It should give indication to user after the completion of work|Function|
 
 ## 1.2 BASIC SURVEY AND REQUIREMENTS
 |Table 2: Obesrvation from a literature survey|
