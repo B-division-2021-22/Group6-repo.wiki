@@ -15,7 +15,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |4.|What kind of material can be used?|Acryllic  |Objective|
 |5.|What is the cost of the machine?|within 3000Rs|Constraint|
 |6.|How many hours machine should work?|4 hours|Constraint|
-|7.|What is the size of the machine?|70 cm|Constraint|
+|7.|What is the size of the machine?|1.5 ft*1.5 ft|Constraint|
 |8.|How much area machine should cover in its first charge?|30sq feet| Constraint|
 |9.|Is machine should detect the any obstacles?|Yes| Function|
 |10.|What other features are expected?|It should give indication to user after the completion of work|Function|
@@ -56,7 +56,7 @@ Design a semi-automatic floor cleaning machine which is able to do cleaning proc
 
  ## Problem definition version 1.4.1
 
-Design a semi-automatic floor cleaning machine,which is able to do accurate and hygienic floor cleaning process,it should be portable and user friendly. Machine must not exceed the size of 70 cm and the machine should be able to clean area of 30sq feet and give power backup upto 4hrs,within the budget of 3000Rs.
+Design a semi-automatic floor cleaning machine,which is able to do accurate and hygienic floor cleaning process,it should be portable and user friendly. Machine must not exceed the size of 1.5 ft*1.5 ft and the machine should be able to clean area of 30sq feet and give power backup upto 4hrs,within the budget of 3000Rs.
 
 
 
