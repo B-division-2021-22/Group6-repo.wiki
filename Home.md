@@ -49,7 +49,7 @@ Design a semi-automatic floor cleaning machine which is able to do cleaning proc
 |-----|-----------|
 |1|The machine should be less weighted|
 |2|Cost of the machine should be within 3000rs|
-|3|Size of the machine is 70cm|
+|3|Size of the machine is 1.5 ft*1.5 ft|
 |4|The machine should work for 1 hrs|
 |5|Colour of the machine is black colour|
 |6|Machine should covers the area of 30sq feet in its first charge|
