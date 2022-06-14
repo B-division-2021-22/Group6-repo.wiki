@@ -109,7 +109,7 @@ Design a semi-automatic floor cleaning machine,which is able to do accurate and 
 |-|------------|-------|-------|
 |1|BROOM|CIRCULAR![image](https://user-images.githubusercontent.com/105428085/172208853-aff31f05-7561-4f5e-9672-5a713c496482.png)|CYLINDRICAL![image](https://user-images.githubusercontent.com/105428085/172209261-920499d2-ce3d-4ac2-b6ff-13bd99efe165.png)|
 |2|MOTOR|DC MOTOR ![image](https://user-images.githubusercontent.com/105428085/172209644-a41efe79-8c6f-49fc-bfa8-e4f617928d1a.png)|SERVO MOTOR![image](https://user-images.githubusercontent.com/105428085/172210212-471800a1-d323-4478-ad9d-af8ae4be8b15.png)|
-|3|BASE SHEET|WOODSHEET![image](https://user-images.githubusercontent.com/105428085/172211090-caaf6135-190b-45d9-83f4-6cc7de31e474.png)|STEEL SHEET![image](https://user-images.githubusercontent.com/105428085/172210789-7b99e0bf-9e03-4a6b-98de-c3ca3b7c6b9e.png)|
+|3|BASE SHEET|Acrylic|
 |4|ENERGY PROVIDER|BATTERY![image](https://user-images.githubusercontent.com/105428085/172211392-dd5c0465-ea78-4cbf-9130-d0413ad26f65.png)|PLUG IN WALL![image](https://user-images.githubusercontent.com/105428085/172211568-602a3735-f9c2-41ee-9086-ad9891d151ef.png)|
 |5|INDICATION|LED![image](https://user-images.githubusercontent.com/105428085/172212091-52de0950-16ed-4ef9-aa23-db30d67526eb.png)|BUZEER![image](https://user-images.githubusercontent.com/105428085/172212465-09ee4ca9-a346-4795-b768-73650be55821.png)|
 ## 2.6 Concept Generation
