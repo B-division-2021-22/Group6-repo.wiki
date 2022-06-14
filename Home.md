@@ -48,7 +48,7 @@ Design a semi-automatic floor cleaning machine which is able to do accurate and 
 |Sl.no|Constraints|
 |-----|-----------|
 |1|The machine should be less weighted|
-|2|Cost of the machine should be within 3000RS|
+|2|Cost of the machine should be within 3000rs|
 |3|Size of the machine is 70cm|
 |4|The machine should work for 4hrs|
 |5|Colour of the machine is black colour|
