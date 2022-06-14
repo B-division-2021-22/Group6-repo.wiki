@@ -139,7 +139,7 @@ Design a semi-automatic floor cleaning machine,which is able to do accurate and 
 |SAFETY|9|+|++|DATUM|
 |EASE OF USE|8|-|+|DATUM|
 |PORTABILITY|6|-|+|DATUM|
-|USE OF STANDARD PARTS|5|-|--|DATUM|
+|USE OF STANDARD PARTS|5|-|-|DATUM|
 |COST|7|+|+|DATUM|
 |SCORE(+)||16|39||
 |SCORE(-)||-19|-10||
