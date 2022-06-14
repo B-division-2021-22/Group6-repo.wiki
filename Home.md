@@ -17,7 +17,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |6.|How many hours machine should work?|4 hours|Constraint|
 |7.|What is the size of the machine?|70 cm|Constraint|
 |8.|How much area machine should cover in its first charge?|30sq feet| Constraint|
-|9.|Is machine should detect the any obstacles?|yes| Function|
+|9.|Is machine should detect the any obstacles?|Yes| Function|
 |10.|What other features are expected?|It should give indication to user after the completion of work|Function|
 
 ## 1.2 BASIC SURVEY AND REQUIREMENTS
@@ -36,7 +36,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |Sl.no|Objectives|
 |-----|----------|
 |1|Machine should be semi-automatic|
-|2|machine should be portable|
+|2|Machine should be portable|
 |3|Machine should be light weight|
 |4|Machine should be user-friendly|
 
