@@ -12,7 +12,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |1.|Should the machine be automatic or manual?|The machine should be semiautomatic|Objective|
 |2.|Machine should be fixed or portable?|The machine should be portable|Objective|
 |3.|Should the machine be user-friendly?|Yes|Objective|
-|4.|What kind of material can be used?|Acrylic  |Objective|
+|4.|What kind of material can be used?|Acrylic|Constraint|
 |5.|What is the cost of the machine?|within 3000Rs|Constraint|
 |6.|How many hours machine should work?|1 hour|Constraint|
 |7.|What is the size of the machine?|1.5 ft*1.5 ft|Constraint|
