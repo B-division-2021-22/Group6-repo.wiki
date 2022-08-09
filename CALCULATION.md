@@ -1,39 +1,37 @@
 ## 3D MODEL
 
-## FLOW CHART
-
-## BILLS OF MATERIAL
-
 ## SIZE OF THE MOTOR
 > Total Load=M<sub>acry</sub>+M<sub>w</sub>+M<sub>c</sub>
   
    * M<sub>arcy</sub> = ρ * V
           
-            = 1.15 * 25 * 12 * 0.5
+            = 1.15 * 30 * 22 * 0.5
            
-            = 172.5g
+            = 379.5g
 
-    * M<sub>w</sub> = 5 * 4 
+   * M<sub>wheel</sub> = 15 * 2 + 5
              
-            = 20g
+            = 35g
 
-    * M<sub>c</sub> = 30g
+   * M<sub>broom</sub> = 10g
 
- > Total Load = 172.5 + 20  +30
+
+
+ >1.  Total Load = 379.5 + 35 + 10
             
-           = 222.5g
+           = 424.5g
           
-           = 0.2225kg
+           = 0.42kg
 
- > Force = µ * TL * FOS
+ >2.  Force = µ * TL * FOS
        
-        =  0.5 * 0.22 * 1.5
+        =  0.5 * 0.42 * 1.15
 
-        = 0.165kg
+        = 0.24kg
 
-> Torque = Force * Distance
+> 3. Torque = Force * Distance
 
-       = 0.165 * 65/20
+       = 0.24* 3.25
 
-       = 0.53 kgcm
+       = 0.76 kgcm
 
