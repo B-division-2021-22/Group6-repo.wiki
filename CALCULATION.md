@@ -25,13 +25,28 @@
 
  >2.  Force = µ * TL * FOS
        
-        =  0.5 * 0.42 * 1.15
+        =  0.4 * 0.42 * 1.3
 
-        = 0.24kg
+        = 0.21kg
 
 > 3. Torque = Force * Distance
 
-       = 0.24* 3.25
+       = 0.21* 3.25
 
-       = 0.76 kgcm
+       = 0.68 kgcm
 
+N = 200rpm
+
+Power Calculation
+
+80mA @ 5V
+
+80 * 1.5(POS) * 3(no.of motors)
+
+360mA @ 5V
+
+P = V * I
+ 
+    = 0.36 * 5
+
+    = 1.8 watt 
