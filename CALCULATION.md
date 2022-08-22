@@ -1,4 +1,12 @@
 ## 3D MODEL
+![image](https://user-images.githubusercontent.com/105428085/185983703-016ac9c6-52a3-4dea-9ecc-0427ae6d1284.png)
+
+![image](https://user-images.githubusercontent.com/105428085/185983951-f8c55361-ba94-4a33-b76b-f20f6578d1ff.png)
+![image](https://user-images.githubusercontent.com/105428085/185984308-c3e95c27-0968-4a45-9ed1-72d38bd33011.png)
+
+## CIRCUIT DIAGRAM
+![image](https://user-images.githubusercontent.com/105428085/185980702-4362670d-66c0-41b2-b300-6d15da2f4d93.png)
+
 
 ## SIZE OF THE MOTOR
 > Total Load=M<sub>acry</sub>+M<sub>w</sub>+M<sub>c</sub>
