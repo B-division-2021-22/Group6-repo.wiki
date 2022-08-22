@@ -15,7 +15,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |4.|What kind of material can be used?|Acrylic|Constraint|
 |5.|What is the cost of the machine?|within 3000Rs|Constraint|
 |6.|How many hours machine should work?|1 hour|Constraint|
-|7.|What is the size of the machine?|1.5 ft*1.5 ft|Constraint|
+|7.|What is the size of the machine?|12 * 9 * 0.5 inches|Constraint|
 |8.|How much area machine should cover in its first charge?|30sq feet| Constraint|
 |9.|Is machine should detect the any obstacles?|Yes| Function|
 |10.|What other features are expected?|It should give indication to user after the completion of work|Function|
@@ -49,14 +49,14 @@ Design a semi-automatic floor cleaning machine which is able to do cleaning proc
 |-----|-----------|
 |1|The machine should be less weighted|
 |2|Cost of the machine should be within 3000rs|
-|3|Size of the machine is 1.5 ft*1.5 ft|
+|3|Size of the machine is 12inch * 9inch * 0.5inch|
 |4|The machine should work for 1 hrs|
-|5|Colour of the machine is black colour|
+|5|Colour of the machine is white colour|
 |6|Machine should covers the area of 30sq feet in its first charge|
 
  ## Problem definition version 1.4.1
 
-Design a semi-automatic floor cleaning machine,which is able to do accurate and hygienic floor cleaning process,it should be portable and user friendly. Machine must not exceed the size of 1.5 ft*1.5 ft and the machine should be able to clean area of 30sq feet and give power backup upto 1hrs,within the budget of 3000Rs.
+Design a semi-automatic floor cleaning machine,which is able to do accurate and hygienic floor cleaning process,it should be portable and user friendly. size of the machine is 12inch * 9inch * 0.5inch and the machine should be able to clean area of 30sq feet and given power backup is 1hrs,within the budget of 3000Rs.
 
 
 
@@ -152,18 +152,18 @@ Design a semi-automatic floor cleaning machine,which is able to do accurate and 
 |1|SAFETY|+|IT IS NOT SAFER DUE TO ITS ARMS|
 ||EASE OF USE|-|HANDLING IS TOUGH|
 ||PORTABILITY|-|HEAVY|
-||USE OF STANDARD PARTS|-|STANDARD PARTS ARE REQUIRED|
-||COST|+|COST EFFICIENT|
+||USE OF STANDARD PARTS|-|MOST STANDARD PARTS ARE REQUIRED|
+||COST|+|COST IS MORE|
 |2|SAFETY|++|IT IS SAFER BECAUSE CONSTRUCTION OF THE MACHINE|
-||EASE OF USE|+|SIMPLE TO OPERATE
+||EASE OF USE|+|SIMPLE TO OPERATE|
 ||PORTABILITY|+|LIGHT IN WEIGHT|
-||USE OF STANDARD PARTS|--|MORE STANDARD PARTS ARE NOT USED|
+||USE OF STANDARD PARTS|--|MORE STANDARD PARTS ARE USED|
 ||COST|+|COST EFFICIENT|
-|3|SAFETY|0|IT IS NOT SAFE THAN DESIGN 1 AND 2|
-||EASE OF USE|0|NOT MUCH EASY TO USE
-||PORTABILITY|0|IT IS NOT EASY  TO TRANSPORT|
-||USE OF STANDARD PARTS|0|STANDARD PARTS ARE USED
-||COST|0|COSTS MORE|
+|3|SAFETY|0|IT IS SAFE THAN DESIGN 1 AND 2|
+||EASE OF USE|0|IT IS VERY EASY TO USE|
+||PORTABILITY|0|IT IS VERY EASY TO TRANSPORT|
+||USE OF STANDARD PARTS|0|STANDARD PARTS ARE NOT REQURIED|
+||COST|0|COST IS EFFICIENT|
 
 ## Final Design
 
