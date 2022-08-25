@@ -4,7 +4,7 @@
 
 ![image](https://user-images.githubusercontent.com/105428085/186629560-72f856c2-2de4-4d00-8a93-36350d0a6989.png)
 
-> UNO R3
+> UNO Rev3
 
 ![image](https://user-images.githubusercontent.com/105428085/186630963-c9df2516-d803-4f47-a554-72736aa19ece.png)
 
