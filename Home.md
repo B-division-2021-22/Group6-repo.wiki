@@ -14,7 +14,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |3.|Should the machine be user-friendly?|Yes|Objective|
 |4.|What kind of material can be used?|Acrylic|Constraint|
 |5.|What is the cost of the machine?|within 3000Rs|Constraint|
-|6.|How many hours machine should work?|1 hour|Constraint|
+|6.|How many hours machine should work?|15 min|Constraint|
 |7.|What is the size of the machine?|12 * 9 * 0.5 inches|Constraint|
 |8.|How much area machine should cover in its first charge?|30sq feet| Constraint|
 |9.|Is machine should detect the any obstacles?|Yes| Function|
@@ -27,7 +27,7 @@ Home automation industry,is in need of automated cleaning machine which requires
 |*Sl.no|Oservation from Surveys|Requirements*|
 |------|------------------------------|----------------------|
 |1.|Base sheet of the machine |Acrylic|
-|2.|Power backup|The machine should work for at least for 1 hour|
+|2.|Power backup|The machine should work for at least for 15 min|
 |3.|Do you require any signals/sound, to know that machine has completed its work?|Bluetooth|
 |4.|Cost|within 3000Rs|
 
@@ -50,13 +50,13 @@ Design a semi-automatic floor cleaning machine which is able to do cleaning proc
 |1|The machine should be less weighted|
 |2|Cost of the machine should be within 3000rs|
 |3|Size of the machine is 12inch * 9inch * 0.5inch|
-|4|The machine should work for 1 hrs|
+|4|The machine should work for 15 min|
 |5|Colour of the machine is white colour|
 |6|Machine should covers the area of 30sq feet in its first charge|
 
  ## Problem definition version 1.4.1
 
-Design a semi-automatic floor cleaning machine,which is able to do accurate and hygienic floor cleaning process,it should be portable and user friendly. size of the machine is 12inch * 9inch * 0.5inch and the machine should be able to clean area of 30sq feet and given power backup is 1hrs,within the budget of 3000Rs.
+Design a semi-automatic floor cleaning machine,which is able to do accurate and hygienic floor cleaning process,it should be portable and user friendly. size of the machine is 12inch * 9inch * 0.5inch and the machine should be able to clean area of 30sq feet and given power backup is 15 min,within the budget of 3000Rs.
 
 
 
@@ -70,7 +70,7 @@ Design a semi-automatic floor cleaning machine,which is able to do accurate and 
 |3|Machine should collects the dust and store it|
 
 ## Problem Definition Version 1.5.1:-
-Design a semi-automatic floor cleaning machine,which is able to do accurate and hygienic floor cleaning process, which is able to detect and clean the dust,it should be light weight and user friendly. It should not exceed the cost 3000Rs,it should be able to move in a path and clean the area of 30sq feet and it should work upto 1 hrs.The device will give indication after completion of work.
+Design a semi-automatic floor cleaning machine,which is able to do accurate and hygienic floor cleaning process, which is able to detect and clean the dust,it should be light weight and user friendly. It should not exceed the cost 3000Rs,it should be able to move in a path and clean the area of 30sq feet and it should work upto 15 min.The device will give indication after completion of work.
 
 ## 2.Conceptual Design and Product Architecture
 
@@ -109,7 +109,7 @@ Design a semi-automatic floor cleaning machine,which is able to do accurate and 
 |-|------------|-------|-------|
 |1|BROOM|CIRCULAR![image](https://user-images.githubusercontent.com/105428085/172208853-aff31f05-7561-4f5e-9672-5a713c496482.png)|CYLINDRICAL![image](https://user-images.githubusercontent.com/105428085/172209261-920499d2-ce3d-4ac2-b6ff-13bd99efe165.png)|
 |2|MOTOR|DC MOTOR ![image](https://user-images.githubusercontent.com/105428085/172209644-a41efe79-8c6f-49fc-bfa8-e4f617928d1a.png)|SERVO MOTOR![image](https://user-images.githubusercontent.com/105428085/172210212-471800a1-d323-4478-ad9d-af8ae4be8b15.png)|
-|3|BASE SHEET|Acrylic|
+|3|BASE SHEET|Acrylic ![image](https://user-images.githubusercontent.com/105428085/188549329-0c552897-a5c6-455a-896d-44c748d636ac.png)|Foam sheet![image](https://user-images.githubusercontent.com/105428085/188549427-5abaad02-b62a-4822-90bc-f98e8e6f2db4.png)
 |4|ENERGY PROVIDER|BATTERY![image](https://user-images.githubusercontent.com/105428085/172211392-dd5c0465-ea78-4cbf-9130-d0413ad26f65.png)|PLUG IN WALL![image](https://user-images.githubusercontent.com/105428085/172211568-602a3735-f9c2-41ee-9086-ad9891d151ef.png)|
 |5|INDICATION|LED![image](https://user-images.githubusercontent.com/105428085/172212091-52de0950-16ed-4ef9-aa23-db30d67526eb.png)|BUZEER![image](https://user-images.githubusercontent.com/105428085/172212465-09ee4ca9-a346-4795-b768-73650be55821.png)|
 ## 2.6 Concept Generation
